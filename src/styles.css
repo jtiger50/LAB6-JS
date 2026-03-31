@@ -29,3 +29,16 @@ a{color:var(--accent);}
 #chart {
   width: 50%;
 }
+ 
+canvas {
+  width: 100px;
+ }
+
+h1 {
+  margin-bottom: -15px;
+}
+
+ h2 {
+  font-weight: 200;
+  margin-bottom: 10px;
+ }
